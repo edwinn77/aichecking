@@ -1,0 +1,14 @@
+{
+  "geocoding": { "provider": "nominatim" },
+  "ai": {
+    "activeMode": "api",
+    "apiProvider": "gemini",
+    "customApiUrl": ""
+  },
+  "routing": {
+    "useGoogleMaps": true,
+    "defaultSpeedKmh": 30,
+    "serviceDurationMins": 10,
+    "maxVehicleCapacityKg": 500
+  }
+}
